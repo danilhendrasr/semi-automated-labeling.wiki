@@ -1,6 +1,6 @@
 ### [Beranda](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Home)
 ### [Arsitektur](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Arsitektur)
-### [Memulai](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Getting-Started)
+### [Getting Started](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Getting-Started)
 ### Fitur
 - [Upload Dataset](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Upload)
 - [Model Registry](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Registry)
