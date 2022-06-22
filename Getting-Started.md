@@ -1,1 +1,2 @@
-asdf
+# Menjalankan Platform
+# Cara Menggunakan
