@@ -1,6 +1,6 @@
 ### Getting Started
 ### Fungsionalitas
-- Upload dataset
+- Upload Dataset
 - Model Registry
 - Model Deployment 
 - Automatic Annotations
