@@ -3,7 +3,7 @@ memudahkan proses anotasi dataset dengan mengotomasi sebagian pekerjannya, praki
 solusi ini dapat membuat proses anotasi dataset menjadi 3-5x lebih cepat daripada 
 manual labelling. 
 
-Selain itu, kami juga membuat beberapa fitur penunjang seperti model deployment untuk mempermudah
+Selain itu, kami juga membuat beberapa fitur penunjang seperti nodel registry untuk menginput berbagai macam model, model deployment untuk mempermudah
 model deployment pada CVAT, dataset versioning untuk melakukan versioning dataset hasil anotasi,
 post annotation untuk melakukan recheck hasil anotasi.
 
