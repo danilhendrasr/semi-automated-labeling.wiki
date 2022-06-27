@@ -50,7 +50,29 @@ Tidak ada konfigurasi khusus pada `Dockerfile` agar model dapat dideploy di CVAT
 
 `function.yaml` merupakan script yang berisi konfigurasi fungsi deployment nuclio. Penulis telah membuat `#TODO:` yang pengguna dapat ikuti. 
 
-**NOTE:** pada bagian key `spec.build.baseImage`, pengguna dapat mengisi value `username/model-name:version`. Untuk bagian `version` dapat diisi dengan versio pertama dari model (contoh: `v1.0`). Untuk selanjutnya, bagian `version` dapat diabaikan, karena akan terisi otomatis oleh Fungsi Model Deployment.
+**NOTE:** pada bagian key `spec.build.baseImage`, pengguna dapat mengisi value `username/model-name:version`. Untuk bagian `version` dapat diisi dengan versio pertama dari model (contoh: `v1.0`). Untuk selanjutnya, bagian `version` dapat diabaikan, karena akan terisi otomatis oleh **Fungsi Model Deployment**.
+
+#### 5. Konfigurasi `main.py`
+
+`main.py` merupakan script yang berisi konfigurasi inisiasi dan inferensi model. Penulis telah membuat `#TODO:` yang pengguna dapat ikuti. Perlu diperhatikan bahwa `main.py` akan depend terhadap `model_handler.py` untuk proses load dan inference model.
+
+#### 6. Konfigurasi `model_handler.py`
+
+`model_handler.py` merupakan script yang digunakan sebagai utilitas dalam load dan inference model. Proses load/inference model membutuhkan depedensi kode lainnya, sehingga `model_handler.py` dibuat untuk mengatasi hal tersebut.
+
+#### 7. Konfigurasi `.github/workflows/ci.yaml`
+
+`ci.yaml` berisi konfigurasi github action. Action akan ter-trigger oleh Github Release. Tujuan dari github action adalah untuk: 
+
+- Build Docker Image
+- Debug model in nuclio container
+- Delete release if one function failure
+
+**NOTE:** `ci.yaml` akan sangat berguna jika dipadukan dengan **Fungsi Model Registry** dan **Model Deployment** pada Streamlit.
+
+
+
+
 
 
 
