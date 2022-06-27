@@ -89,3 +89,17 @@ Berikut dokumentasi penggunaan Fungsi Model Registry pada Streamlit. Fungsi ini 
 - **Release Description**: Deskripsi release model, dapat disesuaikan sendiri
 - **Release Tag**: Github tag, disarankan untuk mengikuti [semantic versioning](https://semver.org)
 - **Model Asset(s)**: Model weights yang akan digunakan
+
+## ⚙️ CI Github Actions
+
+Saat pengguna menggungah model weights menggunakan **Fungsi Model Registry**, github release akan terbuat dan github actions akan ter-trigger. Flow dari github actions dapat dilihat pada gambar dibawah:
+
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/39303602/175862718-68c7eeec-6e6a-4580-8a26-f153a79c3edc.png)
+
+![image](https://user-images.githubusercontent.com/39303602/175862854-656acd95-e2b6-4b87-9f32-6917e80c8ca8.png)
+
+</div>
+
+Tujuan dari Github Actions adalah untuk debug model apakah bisa di-deploy di CVAT (menggunakan Nuclio) atau tidak. Jika model lolos debug makan model tersebut dapat dipastikan bisa di-deploy di CVAT.
