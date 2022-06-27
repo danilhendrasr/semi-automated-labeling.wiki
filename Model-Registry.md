@@ -70,9 +70,22 @@ Tidak ada konfigurasi khusus pada `Dockerfile` agar model dapat dideploy di CVAT
 
 **NOTE:** `ci.yaml` akan sangat berguna jika dipadukan dengan **Fungsi Model Registry** dan **Model Deployment** pada Streamlit.
 
+## 💽 Regist Model Weights with Model Registry Function
 
+Berikut dokumentasi penggunaan Fungsi Model Registry pada Streamlit. Fungsi ini dapat digunakan jika pengguna sudah membuat repository model sesuai dengan langkah diatas.
 
+<div align="center">
 
+![image](https://user-images.githubusercontent.com/39303602/175861502-c73ba641-bbb5-4f40-b963-62c64b446d27.png)
 
+</div>
 
+**Keterangan:** 
 
+- **Repository URL**: URL repository dari model registry yang sudah dibuat
+- **Personal Access Token**: Token Github untuk keperluan clone dan release model, dapat dibuat pada [link berikut](https://github.com/settings/tokens).
+- **Branch/Tag**: Branch dari repository yang akan di-clone.
+- **Release Title**: Judul Github Release, lebih baik jika disesuaikan dengan tag
+- **Release Description**: Deskripsi release model, dapat disesuaikan sendiri
+- **Release Tag**: Github tag, disarankan untuk mengikuti [semantic versioning](https://semver.org)
+- **Model Asset(s)**: Model weights yang akan digunakan
