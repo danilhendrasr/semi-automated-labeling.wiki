@@ -3,7 +3,7 @@
 ### [Installations](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Installations)
 ### [Getting Started](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Getting-Started)
 ### [User Guideline](https://github.com/danilhendrasr/semi-automated-labeling/wiki/User-Guideline)
-### Fitur
+### Dokumentasi
 - [Upload Dataset](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Upload)
 - [Model Registry](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Registry)
 - [Model Deployment](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Deployment)
