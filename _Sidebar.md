@@ -9,4 +9,6 @@
 - [Model Deployment](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Deployment)
 - [Automatic Annotation](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Automatic-Annotation)
 - [Dataset Versioning](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Versioning)
-- [Post Annotation](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Post-Annotation)
+- [Label Evalauator](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Post-Annotation)
+- [Dataset Splitter](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Splitter)
+- [Dataset Quality](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Quality)
