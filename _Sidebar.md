@@ -12,3 +12,4 @@
 - [Label Evalauator](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Post-Annotation)
 - [Dataset Splitter](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Splitter)
 - [Dataset Quality](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Quality)
+- [Control Panel Configurations](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Control-Panel-Configurations)
