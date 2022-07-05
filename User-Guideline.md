@@ -38,6 +38,6 @@ Model Deployment berfungsi untuk meng-Initiate Model ke tools Nuclio yang berfun
 Fitur ini dapat digunakan untuk mengevaluasi label/class bounding-box juga dapat melakukan perubahan label/class melalui bantuan FiftyOne+Embedding dengan memberikan tanda(Tag) dan dapat diubah menjadi label/class yang sesuai, untuk penggunaan lengkapnya bisa di cek slides [Terlampir](https://docs.google.com/presentation/d/1fAN1hqjYgT7NTBpYLhrQQrYcoWutwHYYki6CcXFmpL8/edit?usp=sharing)
 
 # 📌**Tutorial pembuatan Token Access Github**
-[Pembuatan Token](https://docs.google.com/presentation/d/1vx1usWWHFnnjei8wRW0To7aFgoDzPmJK1KP5_hc_qco/edit?usp=sharing)
+[Demo Pembuatan Token](https://docs.google.com/presentation/d/1vx1usWWHFnnjei8wRW0To7aFgoDzPmJK1KP5_hc_qco/edit?usp=sharing)
 
 
