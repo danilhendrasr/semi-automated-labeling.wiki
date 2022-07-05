@@ -1,2 +1,1 @@
 # Menjalankan Platform
-# Cara Menggunakan
