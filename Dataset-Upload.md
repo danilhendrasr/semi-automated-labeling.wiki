@@ -20,4 +20,5 @@ Berikut langkah-langkah untuk menggunakan fungsionalitas ini:
 
 ![image](https://user-images.githubusercontent.com/45989466/177300090-38623e28-8fac-4082-8ad3-b0c8d36283c4.png)
 
-7. Tekan tombol "Upload"
+7. Tekan tombol "Upload";
+8. Tunggu beberapa saat hingga muncul flash message yang menandakan bahwa upload berhasil.
