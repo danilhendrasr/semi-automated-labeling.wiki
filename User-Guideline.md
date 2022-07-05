@@ -1,5 +1,6 @@
 # 📌 **Input Dataset**
 
+## 🧶 Upload Dataset
 ![image](https://user-images.githubusercontent.com/77626514/177336766-219acf08-a2c2-4967-8175-1de931030d74.png)
 
 Pengguna dapat melakukan aksi upload dataset dengan menggunakan page Upload dataset yang sudah disediakan di streamlit untuk penggunaan lengkapnya bisa di cek di slides terlampir dibawah ini:
@@ -8,7 +9,7 @@ https://docs.google.com/presentation/d/1DLl4-vBJ-9YdQHmDEN3P5tc7w5FWQQ7jA96vtc8J
 
 # 📌**Configure Model**
 
-## Model Registry
+## 🧶 Model Registry
 
 ![image](https://user-images.githubusercontent.com/77626514/177337460-343d4812-679e-47d1-ad4c-4255bbf5b262.png)
 
@@ -16,7 +17,7 @@ Model Registry merupakan fitur yang bertujuan untuk penyimpanan model (registry)
 
 https://docs.google.com/presentation/d/1HaOTWZrMgvEmU4WStnQnlUKGTrb2qw7BPQw0ovqO2Go/edit?usp=sharing
 
-## Model Deployment
+## 🧶 Model Deployment
 
 ![image](https://user-images.githubusercontent.com/77626514/177338672-e339a50f-362b-4779-8733-3151f04b519d.png)
 
