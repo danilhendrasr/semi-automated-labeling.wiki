@@ -6,11 +6,11 @@ Proses ini menjalankan feature pada streamlit yang terdiri dari:
 1. Upload dataset
 2. Model Registry
 3. Model Deployment 
-4. Automatic Annotations
-5. Dataset Versioning
-6. Post Annotations 
+4. Dataset Splitter
+5. Dataset Quality
+6. Label Evaluator With Embedding
+7. Dataset Versioning
 
-a. Upload Dataset-Memungkinkan pengguna untuk melakukan input dataset melalui streamlit untuk di lanjutkan ke tools anotasi (CVAT)
+Selanjutnya kita bisa melakukan Automatic Annotations pada CVAT dan melakukan penginputan Model melalui "Model Registry". 
 
-b. Model Registry-Melakukan penginputan model kedalam Github Release juga Docker Image untuk mendapatkan model Weights
 
