@@ -10,4 +10,4 @@ Selain itu, kami juga membuat beberapa fitur penunjang seperti:
 2. Model deployment untuk mempermudah model deployment agar bisa menjalankan model di CVAT.
 3. Proses automatic anotasi di CVAT bisa dijalankan secara batch juga interactive.
 4. Dataset versioning untuk melakukan versioning dataset hasil anotasi.
-5. Post annotation untuk melakukan recheck hasil anotasi.
+5. Label Evaluator untuk melakukan recheck hasil anotasi.
