@@ -1,5 +1,8 @@
-# 📌 **User Journey Flow**
+# 📌 **User Journey**
 
+<img width="5472" alt="Semi Automatic Labeling (1)" src="https://user-images.githubusercontent.com/77626514/177550502-83969c96-5216-42e8-8565-8a35d2d8743c.png">
+
+[Image User Journey](https://drive.google.com/file/d/1lyLJNRk7Jnz3h-odNnGedGvOWzpgVbUZ/view?usp=sharing)
 # 📌 **Input Dataset**
 
 ## 🧶 Upload Dataset
