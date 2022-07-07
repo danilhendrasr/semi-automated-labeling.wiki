@@ -6,6 +6,12 @@
 <div align="center">
 
 #  _Feature_</div>
+## 📌 **Control Panel**
+<div align="center">
+
+![control panel](https://user-images.githubusercontent.com/77626514/177725302-cc633984-fc6f-42d0-98ad-4c3487a17ded.png)</div>
+
+Halaman control panel kami sediakan untuk memudahkan user melakukan konfigurasi beberapa hal ketika aplikasi streamlit berjalan seperti input akses CVAT, git user, dump directory, dan port fiftyone. Ketika user sudah mengisi input-input pada laman ini, nilai input-input tersebut akan disimpan pada session state website dan dapat diakses oleh laman lain melalui objek st.session_state.Berikut [cara pengunaanya](https://docs.google.com/presentation/d/1VZnotYi2Ka9E6fpAyHH2YGONoQmV2y_QT3SaZdT6AB8/edit?usp=sharing)
 ## 📌 **Input Dataset**
 
 ### 🧶 Upload Dataset
@@ -35,6 +41,29 @@ Model Registry merupakan fitur yang bertujuan untuk penyimpanan model (registry)
 
 Model Deployment berfungsi untuk meng-Initiate Model ke tools Nuclio yang berfungsi untuk run model engine yang terkonfigurasi dengan CVAT agar dapat menjalankan automatic annotation, untuk penggunaan lengkapnya bisa di cek slides [Terlampir](https://docs.google.com/presentation/d/1F92B8CbKzC8S6AalVAIQHRWIzd2ckZzEOrFJj5iXiG8/edit?usp=sharing)
 
+### 🧶 Automatic Annotation (CVAT)
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/77626514/177727563-8a8ebc41-03d5-4ec8-9c78-c619306b566d.png)</div>
+
+Proses anotasi dilakukan menggunakan tools cvat dan dapat melakukan anotasi secara otomatis dengan model yang sebelumnya sudah kita input melalui:
+Model Registry, Model Deployment. Berikut [cara penggunaanya](https://docs.google.com/presentation/d/1prSQDTc0-4J0JnkmJZkVJCOkOtNUf1MYXT1XDkQ9ZzQ/edit?usp=sharing)
+
+## 📌**Check & Custom Dataset**
+### 🧶 Dataset Splitter
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/77626514/177726828-6ffd4266-89f2-4221-b076-832e78b6f2d7.png)</div>
+
+Dataset Splitter ini berfungsi untuk memecah bagian dataset menjadi beberapa bagian sesuai keinginan pengguna secara acak dan berguna juga untuk mengetahui Ground Truth melalui feature dataset quality pada streamlit. Berikut [cara pengunaanya](https://docs.google.com/presentation/d/1ti8yKN-WSYuQ-_ReYNONn6u0hX5BxE-LATISWfK7Pvg/edit?usp=sharing)
+
+### 🧶 Dataset Quality
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/77626514/177727032-df6c07bd-7c55-4357-aed2-a00dcb464f5c.png)</div>
+
+Feature Dataset Quality berfungsi untuk mengevaluasi dataset predictions dengan dataset ground-truth. Metric yang digunakan dalam evaluasi adalah mAP. Hasil evaluasi juga selanjutnya dapat ditampilkan di FiftyOne. Berikut [cara menggunakannya](https://docs.google.com/presentation/d/1y8q55BbKl8rdlQ86x4aYddM8fG__lqDXV5DD8flrnYg/edit?usp=sharing)
+
 ## 📌**Human Check**
 ### 🧶 Label Evaluator
 <div align="center">
@@ -43,8 +72,7 @@ Model Deployment berfungsi untuk meng-Initiate Model ke tools Nuclio yang berfun
 
 Fitur ini dapat digunakan untuk mengevaluasi label/class bounding-box juga dapat melakukan perubahan label/class melalui bantuan FiftyOne+Embedding dengan memberikan tanda(Tag) dan dapat diubah menjadi label/class yang sesuai, untuk penggunaan lengkapnya bisa di cek slides [Terlampir](https://docs.google.com/presentation/d/1fAN1hqjYgT7NTBpYLhrQQrYcoWutwHYYki6CcXFmpL8/edit?usp=sharing)
 
-###  📌**melakukan proses automatic anotation di CVAT**
-CVAT memberikan kemudahan dalam proses anotasi salah satunya yaitu melakukan proses automatic anotation dengan langkah [Sebagai Berikut](https://docs.google.com/presentation/d/1prSQDTc0-4J0JnkmJZkVJCOkOtNUf1MYXT1XDkQ9ZzQ/edit?usp=sharing)
+
 
 ### 📌**Tutorial pembuatan Token Access Github**
 [Demo Pembuatan Token](https://docs.google.com/presentation/d/1vx1usWWHFnnjei8wRW0To7aFgoDzPmJK1KP5_hc_qco/edit?usp=sharing)
