@@ -76,6 +76,13 @@ Feature Dataset Quality berfungsi untuk mengevaluasi dataset predictions dengan 
 
 Fitur ini dapat digunakan untuk mengevaluasi label/class bounding-box juga dapat melakukan perubahan label/class melalui bantuan FiftyOne+Embedding dengan memberikan tanda(Tag) dan dapat diubah menjadi label/class yang sesuai, untuk penggunaan lengkapnya bisa di cek slides [Terlampir](https://docs.google.com/presentation/d/1fAN1hqjYgT7NTBpYLhrQQrYcoWutwHYYki6CcXFmpL8/edit?usp=sharing)
 
+## 📌 **Versioning*
+### 🧶 Dataset Versioning
+<div align="center">
+
+![image](https://user-images.githubusercontent.com/77626514/177730347-ff5813ab-bdfd-4080-b0ec-f0480ad35dce.png)</div>
+
+Dataset Versioning ini di buat untuk control versi mengguna DVC yang dapat mengontrol version yang tersambung dengan github repo sebagai remote cloud storage yang akan disambungkan bisa menggunakan azure,s3,google cloud dan data set akan di upload di cloud storage yang akan dipilih. Berikut [cara menggunakannya](https://docs.google.com/presentation/d/1znPo5bafqPF6rqG2QildK97SMt4P7AVSd10Cxkk9EF0/edit?usp=sharing)
 
 
 ### 📌**Tutorial pembuatan Token Access Github**
