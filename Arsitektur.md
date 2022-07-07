@@ -2,6 +2,8 @@
 
 <img width="2768" alt="Semi Automatic Labeling (2)" src="https://user-images.githubusercontent.com/77626514/177781635-2b14d753-003f-43ba-b4fe-0bd9456d5cc8.png">
 
+[Image](https://drive.google.com/file/d/11cmkRcjaseTQKMqaabXkp6SVbll3bxTa/view?usp=sharing)
+
 
 Proses ini menjalankan feature pada streamlit yang terdiri dari:
 1. Upload dataset
