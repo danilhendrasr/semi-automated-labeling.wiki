@@ -1,6 +1,7 @@
 # Bagaimana Sistem Ini Berjalan?
 
-![image](https://user-images.githubusercontent.com/77626514/174938838-3d49d334-02e9-45aa-be8c-6db38ea4e183.png)
+<img width="2768" alt="Semi Automatic Labeling (2)" src="https://user-images.githubusercontent.com/77626514/177781635-2b14d753-003f-43ba-b4fe-0bd9456d5cc8.png">
+
 
 Proses ini menjalankan feature pada streamlit yang terdiri dari:
 1. Upload dataset
