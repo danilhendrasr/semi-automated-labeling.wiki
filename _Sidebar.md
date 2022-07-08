@@ -8,7 +8,6 @@
 - [Dataset Upload](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Upload)
 - [Model Registry](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Registry)
 - [Model Deployment](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Model-Deployment)
-- [Automatic Annotation](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Automatic-Annotation)
 - [Dataset Versioning](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Versioning)
 - [Label Evaluator](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Label-Evaluator)
 - [Dataset Splitter](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Splitter)
