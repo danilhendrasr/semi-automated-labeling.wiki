@@ -2,7 +2,7 @@
 ### [Arsitektur](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Arsitektur)
 ### [Installations](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Installations)
 ### [Getting Started](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Getting-Started)
-### [User Guideline](https://github.com/danilhendrasr/semi-automated-labeling/wiki/User-Guideline)
+### [Video Tutorial Penggunaan Platform](https://github.com/danilhendrasr/semi-automated-labeling/wiki/User-Guideline)
 ### Dokumentasi
 - [Control Panel Configurations](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Control-Panel-Configurations)
 - [Dataset Upload](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Dataset-Upload)
