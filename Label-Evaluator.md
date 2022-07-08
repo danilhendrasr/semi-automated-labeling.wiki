@@ -12,4 +12,18 @@ Pertama-tama, user dapat memasukkan nilai `Task Id` dan threshold NMS yand diing
 
 ![image](https://user-images.githubusercontent.com/56458008/177899534-1ef66e0f-7ae7-4be5-b6ad-38125a3a41c3.png)
 
+Halaman Plotly Dash dan Fiftyone dapat diakses melalui link yang tertera seperti gambar diatas.
 
+![image](https://user-images.githubusercontent.com/56458008/177913669-0fb6e414-5d46-41c5-beff-012002a8afc1.png)
+
+Pada halaman Plotly Dash akan terdapat sekumpulan titik yang merepresentasikan embeddings dari masing-masing bounding boxes. User dapat memilih embeddings yang akan ditampilkan menggunakan lasso tool, dan bounding boxes dari embeddings terpilih akan terupdate secara otomatis pada halaman Fiftyone. Selain itu, dibagian bawah pada halaman Plotly Dash terdapat dua buah slider yang dapat melakukan filtering by uniqueness dan normalized square root area.
+
+Untuk melakukan label tagging pada bounding boxes, centang bounding boxes kemudian masuk ke bagian `tag samples or labels`. Kemudian, pada bagian `labels` masukkan tag yang diinginkan.
+
+![image](https://user-images.githubusercontent.com/56458008/177915881-874d93c8-549a-4e1a-947c-e32fc0a14d44.png)
+
+Setelah melakukan label tagging, tekan tombol `Save Label Tags` pada halaman Streamlit. Setelah itu, pada bagian Label Changer akan otomatis tersedia `label tag` sesuai dengan yang sudah ditambahkan pada halaman Fiftyone sebelumnya.
+
+![image](https://user-images.githubusercontent.com/56458008/177921998-4f89a46c-b1c2-4436-a75a-817187068871.png)
+
+Pilihlah `label tag` dan label tujuan yang diinginkan. Kemudian, pilih `Convert Label`, maka semua gambar dengan `label tag` terpilih akan berubah menjadi label tujuan yang telah ditentukan.
