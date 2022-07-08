@@ -2,7 +2,8 @@
 
 Laman control panel kami sediakan untuk memudahkan user melakukan konfigurasi beberapa hal ketika aplikasi streamlit berjalan seperti git user, dump directory, dan port fiftyone. Ketika user sudah mengisi input-input pada laman ini, nilai input-input tersebut akan disimpan pada session state website dan dapat diakses oleh laman lain melalui objek `st.session_state`.
 
-![control panel](https://user-images.githubusercontent.com/77626514/177917006-b0ab39c2-3390-407d-b4ae-2217d4e88f58.png)
+![image](https://user-images.githubusercontent.com/77626514/177927110-be168ec2-2151-4d83-a63c-6825b9e7c94d.png)
+
 
 
 ### Git User
