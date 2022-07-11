@@ -20,10 +20,40 @@ Pada halaman Plotly Dash akan terdapat sekumpulan titik yang merepresentasikan e
 
 Untuk melakukan label tagging pada bounding boxes, centang bounding boxes kemudian masuk ke bagian `tag samples or labels`. Kemudian, pada bagian `labels` masukkan tag yang diinginkan.
 
-![image](https://user-images.githubusercontent.com/56458008/177915881-874d93c8-549a-4e1a-947c-e32fc0a14d44.png)
+![User Flow](https://user-images.githubusercontent.com/56458008/177915881-874d93c8-549a-4e1a-947c-e32fc0a14d44.png)
 
 Setelah melakukan label tagging, tekan tombol `Save Label Tags` pada halaman Streamlit. Setelah itu, pada bagian Label Changer akan otomatis tersedia `label tag` sesuai dengan yang sudah ditambahkan pada halaman Fiftyone sebelumnya.
 
 ![image](https://user-images.githubusercontent.com/56458008/177921998-4f89a46c-b1c2-4436-a75a-817187068871.png)
 
 Pilihlah `label tag` dan label tujuan yang diinginkan. Kemudian, pilih `Convert Label`, maka semua gambar dengan `label tag` terpilih akan berubah menjadi label tujuan yang telah ditentukan.
+
+---
+
+# Technical Documentation
+
+![Process Flow](https://user-images.githubusercontent.com/56458008/178172842-7b909462-a1cc-4835-aabb-5e00958761b1.jpg)
+
+## Default Port
+
+| Application | Default Port |
+|:-----------:|:------------:|
+| Flask       | 6001         |
+| Fiftyone    | 6002         |
+| Plotly Dash | 6003         |
+
+Please check [apps/dash/config.py](https://github.com/danilhendrasr/semi-automated-labeling/blob/restructure/apps/dash/config.py) for more informations.
+
+# API
+
+| Method | Route                      | Request                               | Description                                                                                                                                           |
+|:------:|----------------------------|---------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `GET`  | `/fiftyone/<name>`         | -                                     | Redirect to fiftyone tab wtih `<name>` dataset.                                                                                                       |
+| `GET`  | `/embedding/<name>`        | -                                     | Redirect to plotly dash tab with `name` embeddings.                                                                                                   |
+| `POST` | `/compute`                 | <pre>'name': str</pre>                | Compute `name` dataset uniqueness and embeddings. Then saved `name` dataset information, uniqueness, and embeddings to `name.pickle` at cache folder. |
+| `POST` | `/fiftyone/update`         | <pre>'name': str<br>'ids': list</pre> | Update current fiftyone session to `name` dataset and view to selected patches `ids`.                                                                 |
+| `POST` | `/fiftyone/save/view`      | -                                     | Save fiftyone session view.                                                                                                                           |
+| `POST` | `/delete/cache`            | -                                     | Delete cache folder files.                                                                                                                            |
+| `POST` | `/fiftyone/delete/dataset` | -                                     | Delete all fiftyone dataset on the database.                                                                                                          |
+| `POST` | `/fiftyone/load/from_dir`  | <pre>'name': str<br>'dir': str</pre>  | Load fiftyone dataset from `dir` and saved as `name` dataset.                                                                                         |
+
