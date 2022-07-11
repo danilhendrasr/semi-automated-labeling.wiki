@@ -57,3 +57,4 @@ Please check [apps/dash/config.py](https://github.com/danilhendrasr/semi-automat
 | `POST` | `/fiftyone/delete/dataset` | -                                     | Delete all fiftyone dataset on the database.                                                                                                          |
 | `POST` | `/fiftyone/load/from_dir`  | <pre>'name': str<br>'dir': str</pre>  | Load fiftyone dataset from `dir` and saved as `name` dataset.                                                                                         |
 
+Please check [apps/dash/app_flask.py](https://github.com/danilhendrasr/semi-automated-labeling/blob/restructure/apps/dash/app_flask.py) for more informations.
