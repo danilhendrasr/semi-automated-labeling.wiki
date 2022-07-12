@@ -4,16 +4,12 @@
 
 [Image](https://drive.google.com/file/d/11cmkRcjaseTQKMqaabXkp6SVbll3bxTa/view?usp=sharing)
 
+## User Journey
+<img width="5472" alt="Semi Automatic Labeling (1) (1)" src="https://user-images.githubusercontent.com/77626514/178478068-408a928b-4202-4545-a33f-d3a3559ac4e8.png">
 
-Proses ini menjalankan feature pada streamlit yang terdiri dari:
-1. Upload dataset
-2. Model Registry
-3. Model Deployment 
-4. Dataset Splitter
-5. Dataset Quality
-6. Label Evaluator With Embedding
-7. Dataset Versioning
 
-Selanjutnya kita bisa melakukan Automatic Annotations pada CVAT dan melakukan penginputan Model melalui "Model Registry". 
+## Final Flow
+<img width="2528" alt="Semi Automatic Labeling (4)" src="https://user-images.githubusercontent.com/77626514/178477876-c8e5fe4f-d8a1-4140-a364-a4c81f284e3c.png">
+
 
 
