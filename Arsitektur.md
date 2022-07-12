@@ -1,4 +1,5 @@
 # Bagaimana Sistem Ini Berjalan?
+# [Flow in Figma](https://www.figma.com/file/63pUbnco4ohRC1psRp4EmE/Semi-Automatic-Labeling?node-id=0%3A1)
 
 <img width="2768" alt="Semi Automatic Labeling (2)" src="https://user-images.githubusercontent.com/77626514/177781635-2b14d753-003f-43ba-b4fe-0bd9456d5cc8.png">
 
