@@ -1,6 +1,5 @@
 ### [Home](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Home)
 ### [Arsitektur](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Arsitektur)
-### [Installations](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Installations)
 ### [Getting Started](https://github.com/danilhendrasr/semi-automated-labeling/wiki/Getting-Started)
 ### [Video Tutorial Penggunaan Platform](https://github.com/danilhendrasr/semi-automated-labeling/wiki/User-Guideline)
 ### Dokumentasi
