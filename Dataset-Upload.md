@@ -1,6 +1,9 @@
 # Introduction
 Fitur ini digunakan untuk menyediakan opsi pengunggahan dataset baru ke CVAT selain melalui mekanisme otomatis menggunakan buffer service serta melalui UI CVAT itu sendiri. Perbedaan fungsionalitas ini dengan UI CVAT adalah fungsionalitas ini akan membuat sebuah repository dataset baru pada GitHub (untuk saat ini terbatas pada GitHub) kemudian dataset tersebut akan dikirim ke CVAT sebagai task baru. 
 
+![image](https://user-images.githubusercontent.com/77626514/178482536-11231dda-0551-48b0-bcff-8a537048dcdb.png)
+
+
 # Penggunaan
 Berikut langkah-langkah untuk menggunakan fungsionalitas ini:
 1. Siapkan dataset berupa kumpulan gambar dengan ekstensi `.jpg`, `.jpeg`, atau `.png`;
