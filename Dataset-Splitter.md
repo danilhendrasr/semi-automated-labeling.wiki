@@ -2,6 +2,8 @@
 
 Dataset Splitter ini berfungsi untuk memecah bagian dataset menjadi beberapa bagian sesuai keinginan pengguna secara acak dan berguna juga untuk mengetahui Ground Truth melalui feature dataset quality pada streamlit.
 
+![image](https://user-images.githubusercontent.com/77626514/178483050-e1ddc183-bbff-4d02-8f83-96bfab0db3a2.png)
+
 
 ![image](https://user-images.githubusercontent.com/77626514/177916277-2b998294-4f1a-4a9c-b7c6-7fa214b3a037.png)
 
