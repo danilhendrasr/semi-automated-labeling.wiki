@@ -6,7 +6,12 @@
 
 Secara keseluruhan, terdapat 4 services yang perlu dijalankan untuk semi-automated labeling, yakni CVAT, Streamlit, Flask, dan Dash.
 
-# Menjalankan CVAT
+# CVAT Installation
+How to install Computer Vision Annotations Tools (CVAT) on Ubuntu
+
+Instalasi CVAT dapat dilihat pada [Link Ini](https://openvinotoolkit.github.io/cvat/docs/administration/basics/installation/)
+
+
 
 (Isi disini @dwi)
 
