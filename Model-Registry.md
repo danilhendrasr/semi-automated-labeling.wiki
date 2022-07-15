@@ -1,6 +1,9 @@
 ## 📌 Introduction
 
-**Model Registry** merupakan fitur yang bertujuan untuk penyimpanan (registry) konfigurasi model pada repository Github. Konfigurasi model yang disimpan merupakan model yang akan dideploy di CVAT. Untuk mempermudah pembuatan model registry, penulis telah menyiapkan [Github Repostiroy Template](https://github.com/ruhyadi/model-registry-cvat-template) yang dapat dijadikan acuan.
+**Model registry** merupakan fungsi untuk menyimpan _konfigurasi_ dan _weights_ model AI. Tujuan dari fungsi ini adalah sebagai mekanisme sentralisasi penyimpanan model, sehingga pengguna dapat dengan mudah menggunakan model dalam proses anotasi. Mekanisme fungsi dapat dilihat pada gambar dibawah:
+
+![image](https://user-images.githubusercontent.com/39303602/179161622-010abed5-ac1f-4894-98e9-ac687392c230.png)
+
 
 ## 🧶 How to Create Model Registry
 
@@ -65,8 +68,7 @@ Tidak ada konfigurasi khusus pada `Dockerfile` agar model dapat dideploy di CVAT
 `ci.yaml` berisi konfigurasi github action. Action akan ter-trigger oleh Github Release. Tujuan dari github action adalah untuk: 
 
 - Build Docker Image
-- Debug model in nuclio container
-- Delete release if one function failure
+- Delete release if build failed
 
 **NOTE:** `ci.yaml` akan sangat berguna jika dipadukan dengan **Fungsi Model Registry** dan **Model Deployment** pada Streamlit.
 
@@ -89,17 +91,3 @@ Berikut dokumentasi penggunaan Fungsi Model Registry pada Streamlit. Fungsi ini 
 - **Release Description**: Deskripsi release model, dapat disesuaikan sendiri
 - **Release Tag**: Github tag, disarankan untuk mengikuti [semantic versioning](https://semver.org)
 - **Model Asset(s)**: Model weights yang akan digunakan
-
-## ⚙️ CI Github Actions
-
-Saat pengguna menggungah model weights menggunakan **Fungsi Model Registry**, github release akan terbuat dan github actions akan ter-trigger. Flow dari github actions dapat dilihat pada gambar dibawah:
-
-<div align="center">
-
-![image](https://user-images.githubusercontent.com/39303602/175862718-68c7eeec-6e6a-4580-8a26-f153a79c3edc.png)
-
-![image](https://user-images.githubusercontent.com/39303602/175862854-656acd95-e2b6-4b87-9f32-6917e80c8ca8.png)
-
-</div>
-
-Tujuan dari Github Actions adalah untuk debug model apakah bisa di-deploy di CVAT (menggunakan Nuclio) atau tidak. Jika model lolos debug makan model tersebut dapat dipastikan bisa di-deploy di CVAT.
