@@ -1,8 +1,14 @@
 # Semi-Automated Labeling
 
-(deskripsi semi-automated labeling)
+(deskripsi semi-automated labeling @dwi)
+
+(Isi gambar @william)
 
 Secara keseluruhan, terdapat 4 services yang perlu dijalankan untuk semi-automated labeling, yakni CVAT, Streamlit, Flask, dan Dash.
+
+# Menjalankan CVAT
+
+(Isi disini @dwi)
 
 # Menjalankan Streamlit, Flask, dan Dash
 Service Streamlit, Flask, dan Dash dapat dijalankan dengan menjalankan script `run_streamlit.sh`, `run_flask.sh`, dan `run_dash.sh`. Ketiga service Streamlit, Flask, dan Dash perlu dijalankan secara paralel dan mempunyai akses ke storage Fiftyone yang sama.
