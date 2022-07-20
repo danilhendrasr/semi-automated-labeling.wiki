@@ -8,10 +8,6 @@ Secara keseluruhan, terdapat 4 services yang perlu dijalankan untuk semi-automat
 
 Instalasi CVAT dapat dilihat pada [Link Ini](https://intern2.gitbook.io/dataops/pt8b8gSk4P3L6QrfpU0Q/)
 
-
-
-(Isi disini @dwi)
-
 # Menjalankan Streamlit, Flask, dan Dash
 Service Streamlit, Flask, dan Dash dapat dijalankan dengan menjalankan script `run_streamlit.sh`, `run_flask.sh`, dan `run_dash.sh`. Ketiga service Streamlit, Flask, dan Dash perlu dijalankan secara paralel dan mempunyai akses ke storage Fiftyone yang sama.
 
