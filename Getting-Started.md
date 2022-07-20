@@ -1,15 +1,12 @@
 # Semi-Automated Labeling
 
-(deskripsi semi-automated labeling @dwi)
-
-(Isi gambar @william)
+Semi automated Labelling adalah proyek intern MBKM Batch 2 sebagai solusi untuk memudahkan proses anotasi dataset dengan mengotomasi sebagian pekerjannya, prakiraan awal solusi ini dapat membuat proses anotasi dataset menjadi 3-5x lebih cepat daripada manual labelling.
 
 Secara keseluruhan, terdapat 4 services yang perlu dijalankan untuk semi-automated labeling, yakni CVAT, Streamlit, Flask, dan Dash.
 
 # CVAT Installation
-How to install Computer Vision Annotations Tools (CVAT) on Ubuntu
 
-Instalasi CVAT dapat dilihat pada [Link Ini](https://openvinotoolkit.github.io/cvat/docs/administration/basics/installation/)
+Instalasi CVAT dapat dilihat pada [Link Ini](https://intern2.gitbook.io/dataops/pt8b8gSk4P3L6QrfpU0Q/)
 
 
 
